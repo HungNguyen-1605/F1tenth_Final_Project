@@ -314,7 +314,9 @@ When 10 laps are completed, the car stops automatically and prints a summary tab
 
 To check for collisions, watch Terminal 1: any collision is logged as `COLLISION: ego_racecar`. No such line during the 10 laps means a clean run.
 
-For example with only 2 laps:
+For example with only 1 laps (Instruction changing number of laps includes in this video):
+
+https://github.com/user-attachments/assets/40b258ae-5102-49ca-acb2-54881eded37f
 
 <!-- TODO(video): the car completes 10 laps around the 5 obstacles and the final summary table -->
 
