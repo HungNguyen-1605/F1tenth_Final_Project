@@ -373,6 +373,8 @@ Design notes:
   ```bash
   export CONTROLLER_PATH=/path/to/autonomous_controller.py
   ```
+HOW TO FIX WHEN THERE IS ONLY 1 CAR:
+https://github.com/user-attachments/assets/e4c2a1d4-554b-4fe9-8f56-6760f06edd2c
 
 <!-- TODO(video): run race4.launch.py, 4 cars start, the ego car overtakes the 3 robots, leaderboard in the terminal -->
 
