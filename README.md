@@ -379,7 +379,7 @@ Design notes:
 
 The race finishes when all cars complete 10 laps. The dashboard shows the final ranking and lap log. In Terminal 1, a clean run has no `COLLISION: ...` line for the ego car.
 
-<!-- TODO(video): race result - the ego car finishes 10 laps without collision -->
+**https://youtu.be/tOIjRLXh9Oo**
 
 ---
 
@@ -477,18 +477,6 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 
 ---
 
-## Results
-
-| Challenge | Map | Cars | Laps | Collisions | Best lap | Average lap |
-|---|---|---|---|---|---|---|
-| 1 – Static obstacles | `Zandvoort_map_obtacles` | 1 | 10 | 0 | _fill in_ | _fill in_ |
-| 2 – Dynamic obstacles | `Zandvoort_map` | 4 | 10 | 0 | _fill in_ | _fill in_ |
-
-Rosbag files: `rosbags/challenge1_static` and `rosbags/challenge2_dynamic` (or the Drive link: _add link here_).
-
-<!-- TODO(video): combined demo of both challenges, placed at the end of the README -->
-
----
 
 ## Acknowledgements
 
