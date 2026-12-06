@@ -279,32 +279,23 @@ Use the **Publish Point** tool in RViz to read coordinates on the map, and check
 
 **Goal:** complete 10 consecutive laps on the track with 5 obstacles, without any collision.
 
-### Step 1 – Select the obstacle map and 1 agent
+### Step 1 – Launch the simulator (Terminal 1)
 
 ```bash
 cd ~/F1Tenth-Repository
-sed -i "s|map_path:.*|map_path: '$(pwd)/src/f1tenth_gym_ros/maps/Zandvoort_map_obtacles'|" src/f1tenth_gym_ros/config/sim.yaml
-sed -i "s|num_agent:.*|num_agent: 1|" src/f1tenth_gym_ros/config/sim.yaml
-colcon build
-source install/setup.bash
-```
-
-### Step 2 – Launch the simulator (Terminal 1)
-
-```bash
-cd ~/F1Tenth-Repository
+colcon build --packages-select f1tenth_gym_ros
 source install/setup.bash
 ros2 launch f1tenth_gym_ros gym_bridge_launch.py
 ```
-
 RViz opens and shows the track with the obstacles and the car.
 
 <!-- TODO(video): start the simulator with the 5-obstacle map, RViz shows it correctly -->
 
-### Step 3 – Run the controller (Terminal 2)
+### Step 2 – Run the controller (Terminal 2)
 
 ```bash
 cd ~/F1Tenth-Repository
+colcon build --packages-select lidar_test
 source install/setup.bash
 ros2 run lidar_test autonomous_drive
 ```
@@ -322,6 +313,8 @@ The terminal prints the lap timer:
 When 10 laps are completed, the car stops automatically and prints a summary table (best lap, average lap time).
 
 To check for collisions, watch Terminal 1: any collision is logged as `COLLISION: ego_racecar`. No such line during the 10 laps means a clean run.
+
+For example with only 2 laps:
 
 <!-- TODO(video): the car completes 10 laps around the 5 obstacles and the final summary table -->
 
