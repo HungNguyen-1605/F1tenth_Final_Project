@@ -143,7 +143,7 @@ grep -n "MAX_AGENTS" ~/F1Tenth-Repository/src/f1tenth_gym_ros/f1tenth_gym_ros/gy
 # expected: MAX_AGENTS = 4
 ```
 
-<!-- TODO(video): environment installation - clone the repos, copy files, colcon build succeeds -->
+https://github.com/user-attachments/assets/a5f517cf-e7e7-4738-a80b-836deb78ea51
 
 ---
 
@@ -222,7 +222,7 @@ Quick command:
 
 ```bash
 cd ~/F1Tenth-Repository
-sed -i "s|num_agent:.*|num_agent: 4|" src/f1tenth_gym_ros/config/sim.yaml
+sed -i "s|num_agent:.*|num_agent: 1|" src/f1tenth_gym_ros/config/sim.yaml
 ```
 
 ### 4.3 Namespaces and topics of the extra cars
