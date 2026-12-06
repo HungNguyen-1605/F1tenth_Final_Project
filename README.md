@@ -102,7 +102,7 @@ Executables registered in `setup.py`:
 
 Tested on Ubuntu 22.04 with ROS 2 Humble.
 
-This repository only holds the project files, so first install the base simulator, then copy the project files over it.
+**This repository only holds the project files, so first install the base simulator, then copy the project files over it.**
 
 ```bash
 # 1. Install the base simulator (follow its tutorial for the F1Tenth Gym dependencies)
