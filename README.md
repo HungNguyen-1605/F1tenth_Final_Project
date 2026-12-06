@@ -383,7 +383,7 @@ https://github.com/user-attachments/assets/e4c2a1d4-554b-4fe9-8f56-6760f06edd2c
 
 The race finishes when all cars complete 10 laps. The dashboard shows the final ranking and lap log. In Terminal 1, a clean run has no `COLLISION: ...` line for the ego car.
 
-**https://youtu.be/tOIjRLXh9Oo**
+https://github.com/user-attachments/assets/f9518f6f-ee1d-484e-aa7c-d42637425c1b
 
 ---
 
@@ -481,6 +481,8 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 
 ---
 
+## Result for both Challenges:
+**Challenge 1:** 
 
 ## Acknowledgements
 
