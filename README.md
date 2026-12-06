@@ -483,6 +483,7 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 
 ## Result for both Challenges:
 **Challenge 1:** https://youtu.be/RiXTXVYDlP4
+
 **Challenge 2:** https://youtu.be/tOIjRLXh9Oo
 
 ## Acknowledgements
