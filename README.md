@@ -299,6 +299,7 @@ colcon build --packages-select lidar_test
 source install/setup.bash
 ros2 run lidar_test autonomous_drive
 ```
+<img width="1920" height="1080" alt="CHA1_fin_10laps" src="https://github.com/user-attachments/assets/3f40bda2-6339-4a3a-9a9f-609e98be71cd" />
 
 The terminal prints the lap timer:
 
@@ -317,8 +318,6 @@ To check for collisions, watch Terminal 1: any collision is logged as `COLLISION
 For example with only 1 laps (Instruction changing number of laps includes in this video):
 
 https://github.com/user-attachments/assets/40b258ae-5102-49ca-acb2-54881eded37f
-
-<!-- TODO(video): the car completes 10 laps around the 5 obstacles and the final summary table -->
 
 ---
 
@@ -385,7 +384,11 @@ https://github.com/user-attachments/assets/e4c2a1d4-554b-4fe9-8f56-6760f06edd2c
 
 The race finishes when all cars complete 10 laps. The dashboard shows the final ranking and lap log. In Terminal 1, a clean run has no `COLLISION: ...` line for the ego car.
 
-https://github.com/user-attachments/assets/f9518f6f-ee1d-484e-aa7c-d42637425c1b
+https://github.com/user-attachments/assets/a3a8c2d4-1684-44d5-96e0-3af953873e7f
+
+When the race is finished:
+
+<img width="1920" height="1080" alt="Screenshot from 2026-12-06 21-14-28" src="https://github.com/user-attachments/assets/35da5f6f-ba57-4589-be7a-b8419d14c544" />
 
 ---
 
