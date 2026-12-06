@@ -224,6 +224,7 @@ Quick command:
 cd ~/F1Tenth-Repository
 sed -i "s|num_agent:.*|num_agent: 1|" src/f1tenth_gym_ros/config/sim.yaml
 ```
+https://github.com/user-attachments/assets/06f0ddcf-cb7a-4721-b1ae-e43065b97e0a
 
 ### 4.3 Namespaces and topics of the extra cars
 
