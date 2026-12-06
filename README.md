@@ -113,7 +113,7 @@ git clone https://github.com/widegonz/F1Tenth-Repository.git F1Tenth-Repository
 # 2. Clone this project and copy its files into the workspace
 #    (this OVERWRITES gym_bridge.py, gym_bridge_launch.py, gym_bridge.rviz and sim.yaml
 #     of the base simulator with the 4-car versions)
-git clone https://github.com/<your-github-user>/F1tenth_Final_Project.git
+git clone https://github.com/HungNguyen-1605/F1tenth_Final_Project.git
 cp -r F1tenth_Final_Project/src/* ~/F1Tenth-Repository/src/
 
 # 3. Install dependencies
@@ -132,7 +132,7 @@ Fix the map path for your machine (the `map_path` in `sim.yaml` is absolute):
 
 ```bash
 cd ~/F1Tenth-Repository
-sed -i "s|map_path:.*|map_path: '$(pwd)/src/f1tenth_gym_ros/maps/Zandvoort_map'|" src/f1tenth_gym_ros/config/sim.yaml
+sed -i "s|map_path:.*|map_path: '$(pwd)/src/f1tenth_gym_ros/maps/Zandvoort_map_obtacles'|" src/f1tenth_gym_ros/config/sim.yaml
 colcon build && source install/setup.bash
 ```
 
@@ -181,7 +181,7 @@ All simulator settings are in:
 nano ~/F1Tenth-Repository/src/f1tenth_gym_ros/config/sim.yaml
 ```
 
-> After **every** change to `sim.yaml`, rebuild and re-source so the new config is installed:
+After **every** change to `sim.yaml`, rebuild and re-source so the new config is installed:
 > ```bash
 > cd ~/F1Tenth-Repository
 > colcon build
@@ -196,7 +196,7 @@ The map is selected by the `map_path` parameter:
 map_path: '/home/<your_user>/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Zandvoort_map'
 ```
 
-or with one command from `~/F1Tenth-Repository`:
+or with **one command from** `~/F1Tenth-Repository`:
 
 ```bash
 # Empty track
@@ -240,7 +240,7 @@ Robots 2 and 3 have defaults inside `gym_bridge.py`, so they work even if they a
 
 The ego car starts at the **rear** of the formation, and each robot is placed **5 m** apart along the centre line of the track. There are two ways to set this.
 
-**Option A – manual poses.** Put the poses in `sim.yaml`. With the ego at `(0, 0)` and heading `θ = 1.19 rad`, an exact 5 m spacing along the heading is:
+Put the poses in `sim.yaml`. With the ego at `(0, 0)` and heading `θ = 1.19 rad`, an exact 5 m spacing along the heading is:
 
 ```yaml
 num_agent: 4        # ego + 3 additional robots
@@ -269,15 +269,6 @@ stheta3: 1.19
 Rule for any other start: `x_k = x_0 + 5·k·cos θ`, `y_k = y_0 + 5·k·sin θ` for robot `k = 1, 2, 3`.
 Use the **Publish Point** tool in RViz to read coordinates on the map, and check in RViz that no car starts inside a wall.
 
-**Option B – automatic placement along the raceline.** The bridge can place the cars itself:
-
-```yaml
-auto_place: true
-waypoint_file: '/home/<your_user>/F1Tenth-Repository/src/f1tenth_gym_ros/maps/<raceline>.csv'
-spawn_gap: 5.0      # metres between consecutive cars, measured along the raceline
-```
-
-`waypoint_file` is a CSV whose first two columns are `x, y` in metres (same frame as the map); lines starting with `#` are ignored. The ego keeps the `sx, sy` of `sim.yaml`, and every robot is placed `spawn_gap` metres further along the raceline. If the ego is more than 0.5 m away from the raceline the bridge prints a warning. The computed poses are logged as `auto_place <car>: x=... y=... theta=...`.
 
 <!-- TODO(video): place the 4 cars 5 m apart with the ego car at the very back -->
 
@@ -345,7 +336,7 @@ Select the map and set 4 agents (the start poses are in `sim.yaml`, see [Section
 
 ```bash
 cd ~/F1Tenth-Repository
-sed -i "s|map_path:.*|map_path: '$(pwd)/src/f1tenth_gym_ros/maps/Zandvoort_map'|" src/f1tenth_gym_ros/config/sim.yaml
+sed -i "s|map_path:.*|map_path: '$(pwd)/src/f1tenth_gym_ros/maps/Zandvoort_map_obtacles'|" src/f1tenth_gym_ros/config/sim.yaml
 sed -i "s|num_agent:.*|num_agent: 4|" src/f1tenth_gym_ros/config/sim.yaml
 colcon build
 source install/setup.bash
