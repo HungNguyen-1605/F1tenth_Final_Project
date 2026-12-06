@@ -354,6 +354,7 @@ Instead of `ros2 run`, use the 4-car launch file:
 source ~/F1Tenth-Repository/install/setup.bash
 ros2 launch ~/F1Tenth-Repository/src/lidar_test/lidar_test/race4.launch.py
 ```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7df00021-92f7-4ddd-ac8a-ca82b2f52b6e" />
 
 `race4.launch.py` starts **4 instances of the same controller** (`autonomous_controller.py`, algorithm unchanged), one per car. Each instance gets its own node name, remapped `/scan` and `/drive` topics, and its own odometry topic through ROS parameters:
 
