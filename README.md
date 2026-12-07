@@ -503,6 +503,8 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 
 <img width="1920" height="1080" alt="Screenshot from 2026-12-06 21-14-28" src="https://github.com/user-attachments/assets/a196aa59-ff00-452c-9e3a-00d553ec2843" />
 
+Rosbag files (2 GB, zipped): [Download from Google Drive](https://drive.google.com/file/d/1aTBmMM1brMlv6gthJRrX16oHWPhCGHSy/view?usp=sharing)
+
 ## Acknowledgements
 
 - [F1Tenth](https://f1tenth.org/) and [widegonz/F1Tenth-Repository](https://github.com/widegonz/F1Tenth-Repository) for the simulator. `gym_bridge.py` is derived from the original bridge by Hongrui Zheng (MIT License) and extended to 4 cars.
