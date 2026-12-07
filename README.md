@@ -367,6 +367,14 @@ ros2 launch ~/F1Tenth-Repository/src/lidar_test/lidar_test/race4.launch.py
 | Robot 3 | `opp3_controller` | 6.0 m/s | 0.12 |
 
 Design notes:
+- If you want to set the velocity for each cars, go to `/home/cotac05/F1Tenth-Repository/src/lidar_test/race4.launch.py` then you can see:
+```
+EGO_MAX_SPEED = 9.0
+OPP1_MAX_SPEED = 5.0
+OPP2_MAX_SPEED = 5.5
+OPP3_MAX_SPEED = 6.0
+```
+you can change it according to your will. `Caution: some collisions might happen when the velocities were changed, because the cars can overtake in narrow gap and make other hit the track.`
 - The robots are intentionally **slower** than the ego car, so the ego car can really overtake them. The cars in front are slightly faster than the ones behind, so the robots do not catch up with each other in tight corners.
 - The robots use a smaller `safety_margin`, so they do not swerve aggressively into the wall when the ego car passes close beside them.
 - All 4 cars publish their lap results to `/race/events`, and only the ego instance draws the shared race dashboard (position, lap, last/best time, speed, status). The robot instances print nothing.
