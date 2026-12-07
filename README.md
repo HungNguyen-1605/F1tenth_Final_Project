@@ -501,6 +501,8 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 
 **Challenge 2:** [4 cars overtake in  obstacles assigned track](https://youtu.be/tOIjRLXh9Oo)
 
+[**Close shot of Ego car overtakes other cars**](https://youtu.be/09xPK0CjIT8)
+
 <img width="1920" height="1080" alt="Screenshot from 2026-12-06 21-14-28" src="https://github.com/user-attachments/assets/a196aa59-ff00-452c-9e3a-00d553ec2843" />
 
 
