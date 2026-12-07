@@ -495,11 +495,11 @@ For overtaking, increasing `safety_margin` reduces collisions with robots, while
 ---
 
 ## Result for both Challenges:
-**Challenge 1:** https://youtu.be/RiXTXVYDlP4
+**Challenge 1:** [1 car avoids 5 obstacles assigned track](https://youtu.be/RiXTXVYDlP4)
 
 <img width="1920" height="1080" alt="CHA1_fin_10laps" src="https://github.com/user-attachments/assets/296981f0-aed1-446c-b32f-ffb4649e6963" />
 
-**Challenge 2:** https://youtu.be/tOIjRLXh9Oo
+**Challenge 2:** [4 cars overtake in  obstacles assigned track](https://youtu.be/tOIjRLXh9Oo)
 
 <img width="1920" height="1080" alt="Screenshot from 2026-12-06 21-14-28" src="https://github.com/user-attachments/assets/a196aa59-ff00-452c-9e3a-00d553ec2843" />
 
